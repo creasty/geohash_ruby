@@ -79,7 +79,7 @@ module_function
     mids = [latitude, longitude]
     bounds = [[-90.0, +90.0], [-180.0, +180.0]]
 
-    geohash = ''
+    geohash = []
 
     precision.times do |i|
       d = 0
@@ -95,7 +95,7 @@ module_function
       geohash << BASE32[d]
     end
 
-    geohash
+    geohash.join
   end
 
   ###
